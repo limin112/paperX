@@ -4,9 +4,9 @@ export const film = {
   id: 'match-girl',
   title: '卖火柴的小女孩',
   voices: {
-    narrator: { voice: 'Tingting', rate: 158 },
-    girl: { voice: 'Tingting', rate: 160 },
-    granny: { voice: 'Grandma (中文（中国大陆）)', rate: 148 },
+    narrator: { zen: 'Achernar' },
+    girl: { zen: 'Leda', style: 'A little girl of about eight: a soft, small voice.' },
+    granny: { zen: 'Gacrux', style: 'A warm old grandmother: a slow, gentle, smiling voice.' },
   },
   scenes: [
     {
@@ -41,7 +41,7 @@ export const film = {
         { t: 4.8, caption: '她把光捧在手心，伸向那团火。', for: 3.4 },
         { t: 5.2, who: 'girl', do: 'act', name: 'reach', for: 3.5 },
         { t: 6.1, who: 'girl', do: 'mood', mouth: 'smile', brows: 2 },
-        { t: 8.6, caption: '多么暖啊。她舍不得眨眼睛。', for: 2.5 },
+        { t: 8.2, caption: '多么暖啊。她舍不得眨眼睛。', tone: 'Read every word exactly as written, clearly, without adding, skipping or changing any word.', for: 2.5 },
       ],
     },
     {
@@ -51,7 +51,7 @@ export const film = {
       cast: { girl: { actor: 'match-girl-g', at: 'centre', scale: 0.56, mood: { mouth: 'o' } } },
       beats: [
         { t: 0.15, do: 'sparkle', at: 'girl', for: 5.2, count: 17, size: 1.45, steady: true, halo: 145, color: '#ffb45e' },
-        { t: 0.5, caption: '第二根，桌上有一只烤鹅。', for: 3.2 },
+        { t: 0.8, caption: '第二根，桌上有一只烤鹅。', tone: 'Read every word exactly as written, clearly, without adding, skipping or changing any word.', for: 3.2 },
         { t: 0.7, who: 'girl', do: 'look', at: 'goose' },
         { t: 1.3, who: 'girl', do: 'act', name: 'reach', for: 2.5 },
         { t: 4.1, do: 'sparkle', at: 'girl', for: 6.6, count: 24, size: 1.7, steady: true, halo: 190, color: '#ffcf79' },
@@ -59,7 +59,7 @@ export const film = {
         { t: 4.5, who: 'girl', do: 'look', at: [0.7, -0.7] },
         { t: 4.7, who: 'girl', do: 'act', name: 'surprise', for: 2.3 },
         { t: 5.1, who: 'girl', do: 'go', to: [690, 850], dur: 2.2 },
-        { t: 7.9, caption: '每一簇光里，都是她想要的生活。', for: 2.9 },
+        { t: 7.9, caption: '每一簇光里，都是她想要的生活。', tone: 'Read every word exactly as written, clearly, without adding, skipping or changing any word.', for: 2.9 },
         { t: 7.8, who: 'girl', do: 'mood', mouth: 'smile', brows: 3 },
         { t: 8.1, who: 'girl', do: 'act', name: 'hold', for: 2.7 },
       ],

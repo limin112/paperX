@@ -3,10 +3,12 @@ export const film = {
   id: 'emperor-clothes',
   title: '皇帝的新装',
   voices: {
-    narrator: { voice: 'Tingting', rate: 165 },
-    emperor: { voice: 'Tingting', rate: 155 },
-    swindler: { voice: 'Tingting', rate: 175 },
-    boy: { voice: 'Tingting', rate: 205 },
+    narrator: { zen: 'Achernar' },
+    a: { zen: 'Fenrir', style: 'A sly swindler: a smooth, flattering voice.' },
+    b: { zen: 'Umbriel', style: 'A second sly swindler: a quick, eager, sneaky voice.' },
+    boy: { zen: 'Zephyr', style: 'A small child of about six: a bright, honest, surprised voice.' },
+    emperor: { zen: 'Charon', style: 'A vain emperor: a pompous, self-important voice.' },
+    undies: { zen: 'Charon', style: 'A vain emperor: a pompous, self-important voice.' },
   },
   scenes: [
     {

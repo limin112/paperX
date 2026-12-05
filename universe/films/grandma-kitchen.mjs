@@ -3,9 +3,9 @@ export const film = {
   id: 'grandma-kitchen',
   title: '会走的年夜饭',
   voices: {
-    narrator: { voice: 'Tingting', rate: 155 },
-    grandmother: { voice: 'Grandma (中文（中国大陆）)', rate: 145 },
-    girl: { voice: 'Tingting', rate: 175 },
+    narrator: { zen: 'Achernar' },
+    girl: { zen: 'Leda', style: 'A little girl of about eight: a soft, small voice.' },
+    grandmother: { zen: 'Gacrux', style: 'A warm old grandmother: a slow, gentle, smiling voice.' },
   },
   scenes: [
     {
@@ -39,7 +39,7 @@ export const film = {
         { t: 3, who: 'grandmother', do: 'act', name: 'surprise', for: 2.4 },
         { t: 3.5, who: 'girl', do: 'act', name: 'jump', for: 1.8 },
         { t: 5.3, who: 'girl', say: '奶奶，它自己走了！', for: 2.8 },
-        { t: 7.2, caption: '它还挺着肚子，自己走了。', for: 3.3 },
+        { t: 7.4, caption: '它还挺着肚子，自己走了。', for: 3.3 },
         { t: 8, item: 'goose', do: 'move', to: [3500, 1810], dur: 3.4 },
       ],
     },
@@ -80,7 +80,7 @@ export const film = {
         { t: 7.4, who: 'girl', say: '那明年，烤只乌龟？', for: 2.9 },
         { t: 10.2, who: 'grandmother', do: 'act', name: 'laugh', for: 2.3 },
         { t: 10.2, who: 'girl', do: 'act', name: 'laugh', for: 2.3 },
-        { t: 10.3, caption: '年夜饭没吃到，笑却吃饱了。', for: 2.6 },
+        { t: 10.3, caption: '年夜饭没吃到，笑却吃饱了。', tone: 'Speak standard Mandarin Chinese (Putonghua), a little slowly, reading every character exactly as written.', for: 2.6 },
       ],
     },
   ],

@@ -2,7 +2,12 @@
 export const film = {
   id: 'snow-queen',
   title: '冰雪女王',
-  voices: { narrator: { voice: 'Tingting', rate: 158 }, gerda: { voice: 'Tingting', rate: 165 }, kai: { voice: 'Tingting', rate: 154 }, robber: { voice: 'Tingting', rate: 150 } },
+  voices: {
+    narrator: { zen: 'Achernar' },
+    gerda: { zen: 'Callirrhoe', style: 'A brave little girl: a clear, earnest young voice.' },
+    kai: { zen: 'Achird', style: 'A boy of about ten: a young voice, cool and distant at first.' },
+    robber: { zen: 'Autonoe', style: 'A wild robber girl: a loud, rough young voice, warm underneath.' },
+  },
   scenes: [
     {
       place: 'rooftop-roses', duration: 13,
@@ -102,7 +107,7 @@ export const film = {
         { t: 10, do: 'sparkle', at: [1900, 1410], for: 7, count: 28, size: 2, steady: true, halo: 320, color: '#ffe6a8' },
         { t: 13, do: 'sparkle', at: [1900, 1410], for: 3, count: 20, size: 2, steady: true, halo: 320, color: '#ffe6a8' },
         { t: 11.2, who: 'gerda', do: 'act', name: 'hold', for: 4.4 },
-        { t: 16.1, who: 'kai', say: '格尔达……我们回家吧。', for: 3 },
+        { t: 16.1, who: 'kai', say: '格尔达……我们回家吧。', tone: 'Read every word exactly as written, clearly, without skipping or repeating any word.', for: 3 },
         { t: 18.5, caption: '原来最暖的东西，一直都在她眼里。', for: 3.4 },
         { t: 11.4, who: 'gerda', do: 'mood', mouth: 'frown', eyes: 'shut', brows: -11 },
         { t: 13.2, who: 'kai', do: 'mood', eyes: 'open', mouth: 'o', brows: 6 },

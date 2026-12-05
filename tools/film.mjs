@@ -14,7 +14,7 @@ const browser = await chromium.launch({ channel: 'chrome', headless: true, args:
 try {
   const page = await browser.newPage({ viewport: { width: 1280, height: 720 } });
   page.on('pageerror', (e) => console.log('[pageerror]', e.message));
-  await page.goto(`http://localhost:5184/play.html?story=${scene.replace('story:', '')}&style=${style}&film=1&w=${width}${tall ? '&ratio=9:16' : ''}`);
+  await page.goto(`http://localhost:${process.env.FILM_PORT ?? 5184}/play.html?story=${scene.replace('story:', '')}&style=${style}&film=1&w=${width}${tall ? '&ratio=9:16' : ''}`);
   await page.waitForFunction(() => window.play && window.play.ready, null, { timeout: 1200000 });
   const dur = await page.evaluate(() => window.play.duration);
   const n = Math.round(dur * Number(fps));

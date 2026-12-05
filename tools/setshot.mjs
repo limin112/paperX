@@ -10,7 +10,7 @@ try {
   const page = await browser.newPage({ viewport: { width: 1280, height: 720 } });
   page.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') console.log(`[${m.type()}]`, m.text()); });
   page.on('pageerror', (e) => console.log('[pageerror]', e.message));
-  await page.goto(`http://localhost:5184/play.html?set=${id}&style=${style}&film=1&w=1280${zoom ? `&zoom=${zoom}` : ''}`);
+  await page.goto(`http://localhost:${process.env.FILM_PORT ?? 5184}/play.html?set=${id}&style=${style}&film=1&w=1280${zoom ? `&zoom=${zoom}` : ''}`);
   await page.waitForFunction(() => window.play && window.play.ready, null, { timeout: 120000 });
   for (const [n, t] of [[0, 0], [1, 5.2], [2, 15.7]]) {
     await page.evaluate((t) => window.play.render(t), t);

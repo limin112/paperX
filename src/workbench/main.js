@@ -69,7 +69,7 @@ function card(kind, x) {
 function storyCard(s) {
   const cast = s.cast.map((c) => byId.characters.get(c.actor)).filter((x) => x?.head);
   return `<div class="card story" ${attrs('stories', s)}>
-    <div class="cover">${s.thumb ? thumb(s.thumb) : ''}${s.film ? '<span class="badge">已有成片</span>' : ''}</div>
+    <div class="cover">${s.thumb ? thumb(s.thumb) : ''}${s.film ? `<span class="badge">已有成片</span><span class="play" data-film-open="${s.film}" title="播放成片"></span>${films.get(s.film)?.seconds ? `<span class="len">${clock(films.get(s.film).seconds)}</span>` : ''}` : ''}</div>
     <div class="body"><div class="ttl"><h3>${esc(s.title)}</h3><span>${esc(s.author)}${s.year ? ` · ${s.year}` : ''}</span></div><div class="log">${esc(s.logline)}</div>
       <div class="faces">${cast.map((x) => img(x.head)).join('')}<span>${s.cast.length} 个角色 · ${s.places.length} 个地点</span></div></div></div>`;
 }
@@ -198,6 +198,7 @@ document.addEventListener('click', (e) => {
   const t = e.target;
   if (t.dataset.tab) { state.tab = t.dataset.tab; history.replaceState(null, '', `#${state.tab}`); show(); return window.scrollTo({ top: 0 }); }
   if (t.classList.contains('chip')) { if ('story' in t.dataset) state.story = t.dataset.story || null; if ('group' in t.dataset) state.group = t.dataset.group || null; return show(); }
+  if (t.dataset.filmOpen) return detail('films', t.dataset.filmOpen);   // the play button on a story's cover
   if (t.dataset.copy) return copy(t.dataset.copy);
   if (t.id === 'how2') return howTo();
   const sty = t.closest('[data-style]');

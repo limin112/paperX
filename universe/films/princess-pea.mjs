@@ -3,10 +3,10 @@ export const film = {
   id: 'princess-pea',
   title: '豌豆公主',
   voices: {
-    narrator: { voice: 'Tingting', rate: 175 },
-    prince: { voice: 'Tingting', rate: 185 },
-    princess: { voice: 'Tingting', rate: 190 },
-    queen: { voice: 'Grandma (中文（中国大陆）)', rate: 175 },
+    narrator: { zen: 'Achernar' },
+    prince: { zen: 'Puck', style: 'A young prince, about eighteen, with a bright, friendly voice.' },
+    princess: { zen: 'Kore', style: 'A young princess: a gentle, clear voice, polite and a little tired.' },
+    queen: { zen: 'Vindemiatrix', style: 'An old queen: a kind, steady voice with a little royal pride.' },
   },
   scenes: [
     {
@@ -28,7 +28,7 @@ export const film = {
       ],
     },
     {
-      place: 'castle-gate-rain', duration: 12,
+      place: 'castle-gate-rain', duration: 12.6,
       items: { 'gate-doors': { hidden: true } },
       camera: [[0, [1900, 1350], 0.72], [3, [1900, 1420], 0.82], [6, [1900, 1460], 0.95], [9, [1770, 1430], 1.08], [12, [1770, 1430], 1.08]],
       cast: {
@@ -38,14 +38,14 @@ export const film = {
       },
       beats: [
         { t: 0.5, who: 'princess', do: 'appear', dur: 0.8 },
-        { t: 0.7, caption: '雨夜，门外来了一位落汤鸡公主。', for: 3.2 },
+        { t: 0.3, caption: '雨夜，门外来了一位落汤鸡公主。', for: 3.2 },
         { t: 0.9, who: 'princess', do: 'go', to: [1800, 1740], dur: 2.8 },
         { t: 1.1, who: 'princess', do: 'act', name: 'shiver', for: 2.8 },
         { t: 3.8, who: 'princess', do: 'act', name: 'nod', for: 1.2 },
-        { t: 4, who: 'princess', say: '打扰一下，我能避雨吗？我是公主。', for: 3.2 },
+        { t: 4.4, who: 'princess', say: '打扰一下，我能避雨吗？我是公主。', for: 3.2 },
         { t: 6.2, who: 'princess', do: 'act', name: 'wave', for: 1.4 },
-        { t: 7.3, who: 'prince', say: '你的王冠在滴水。', for: 2.2 },
-        { t: 9.1, who: 'princess', say: '它第一次出差，有点紧张。', for: 2.8 },
+        { t: 8.0, who: 'prince', say: '你的王冠在滴水。', for: 2.2 },
+        { t: 9.8, who: 'princess', say: '它第一次出差，有点紧张。', for: 2.8 },
         { t: 10.2, who: 'queen', do: 'look', at: [1810, 1790], for: 1.4 },
         { t: 10.4, do: 'bubbles', at: [1810, 1790], for: 1.3, count: 5, color: '#bde6ff' },
       ],

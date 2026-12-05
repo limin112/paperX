@@ -9,7 +9,7 @@ try {
   page.on('console', (m) => { if (m.type() === 'error') errs.push(m.text()); });
   page.on('pageerror', (e) => errs.push(e.message));
   const t0 = Date.now();
-  await page.goto(`http://localhost:5184/play.html?story=${scene.replace('story:', '')}&style=${style}&film=1&w=1280`);
+  await page.goto(`http://localhost:${process.env.FILM_PORT ?? 5184}/play.html?story=${scene.replace('story:', '')}&style=${style}&film=1&w=1280`);
   await page.waitForFunction(() => window.play && window.play.ready, null, { timeout: 120000 }).catch(() => {});
   console.log('load ms', Date.now() - t0);
   for (const t of times.map(Number)) {

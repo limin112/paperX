@@ -70,6 +70,8 @@ h1,h2,h3{font-family:"Songti SC","STSong",serif;margin:0}
 .faces span{margin-left:20px;color:var(--soft);font-size:13px}
 /* film cards */
 .play{position:absolute;inset:0;margin:auto;width:58px;height:58px;border-radius:50%;background:rgba(255,248,234,.92);display:grid;place-items:center;z-index:1;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.play[data-film-open]{cursor:pointer;transition:transform .2s}
+.play[data-film-open]:hover{transform:scale(1.1)}
 .play::before{content:"";border-left:19px solid var(--accent);border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
 .len{position:absolute;right:12px;bottom:10px;z-index:1;background:rgba(30,20,12,.72);color:#fff8ea;border-radius:6px;padding:0 7px;font-size:12.5px}
 .btn{border:1px solid var(--ink);background:var(--ink);color:#fff8ea;border-radius:10px;padding:7px 15px;cursor:pointer;white-space:nowrap}

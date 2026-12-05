@@ -3,10 +3,10 @@ export const film = {
   id: 'wedding-night',
   title: '豌豆贵宾',
   voices: {
-    narrator: { voice: 'Tingting', rate: 160 },
-    queen: { voice: 'Grandma (中文（中国大陆）)', rate: 150 },
-    prince: { voice: 'Oliver', rate: 160 },
-    princess: { voice: 'Tingting', rate: 165 },
+    narrator: { zen: 'Achernar' },
+    prince: { zen: 'Puck', style: 'A young prince, about eighteen, with a bright, friendly voice.' },
+    princess: { zen: 'Kore', style: 'A young princess: a gentle, clear voice, polite and a little tired.' },
+    queen: { zen: 'Vindemiatrix', style: 'An old queen: a kind, steady voice with a little royal pride.' },
   },
   scenes: [
     {
@@ -46,7 +46,7 @@ export const film = {
         { t: 1.3, who: 'princess', do: 'act', name: 'laugh', for: 2.4 },
         { t: 3.2, item: 'fwGold', do: 'show', dur: 0.5 },
         { t: 3.3, do: 'flash', for: 0.35, color: '#ffe7a3' },
-        { t: 4.5, who: 'prince', say: '我的新娘都没听见，它先翻了个身。', for: 3.5 },
+        { t: 5.0, who: 'prince', say: '我的新娘都没听见，它先翻了个身。', for: 3.5 },
         { t: 4.8, who: 'prince', do: 'act', name: 'shiver', for: 2.6 },
         { t: 8.5, who: 'queen', do: 'act', name: 'clap', for: 2 },
         { t: 8.8, who: 'queen', say: '这么说，它还是婚床的证人。', for: 3.2 },
