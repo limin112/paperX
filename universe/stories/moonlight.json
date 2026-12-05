@@ -1,0 +1,34 @@
+{
+  "id": "moonlight",
+  "title": "一捧月光",
+  "author": "原创",
+  "logline": "海底没有月亮。小美人鱼浮上海面，向船上的王子学会了把月光捧在手心，带回去送给父亲。",
+  "cast": [
+    {
+      "actor": "mermaid-g",
+      "role": "小美人鱼"
+    },
+    {
+      "actor": "sea-king",
+      "role": "海王"
+    },
+    {
+      "actor": "prince-g",
+      "role": "王子"
+    }
+  ],
+  "places": [
+    {
+      "set": "seabed-garden",
+      "use": "海底花园"
+    },
+    {
+      "set": "sea-surface-night",
+      "use": "月夜海面"
+    }
+  ],
+  "cover": {
+    "film": "moonlight",
+    "t": 52
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "id": "thumbelina",
+  "title": "拇指姑娘",
+  "author": "安徒生",
+  "year": 1835,
+  "logline": "一个拇指大的小姑娘被一路抢来抢去，最后被燕子带到了花的国度。",
+  "cast": [
+    {
+      "actor": "thumbelina",
+      "role": "拇指姑娘"
+    },
+    {
+      "actor": "toad",
+      "role": "癞蛤蟆妈妈"
+    },
+    {
+      "actor": "beetle",
+      "role": "金龟子"
+    },
+    {
+      "actor": "field-mouse",
+      "role": "田鼠婆婆"
+    },
+    {
+      "actor": "mole",
+      "role": "鼹鼠先生"
+    },
+    {
+      "actor": "swallow",
+      "role": "燕子"
+    },
+    {
+      "actor": "flower-prince",
+      "role": "花王子"
+    }
+  ],
+  "places": [
+    {
+      "set": "walnut-windowsill",
+      "use": "窗台上的胡桃壳摇篮"
+    },
+    {
+      "set": "lily-pond",
+      "use": "睡莲池塘"
+    },
+    {
+      "set": "autumn-field",
+      "use": "秋天的麦茬地和田鼠洞"
+    },
+    {
+      "set": "mole-tunnel",
+      "use": "鼹鼠的地道"
+    },
+    {
+      "set": "flower-kingdom",
+      "use": "南方的花之国"
+    }
+  ],
+  "outline": [
+    {
+      "scene": 1,
+      "what": "她从一朵花里出生，睡在胡桃壳里"
+    },
+    {
+      "scene": 2,
+      "what": "癞蛤蟆半夜把她偷到睡莲叶上，小鱼咬断叶梗放她漂走"
+    },
+    {
+      "scene": 3,
+      "what": "冬天来了，田鼠收留她，要她嫁给鼹鼠"
+    },
+    {
+      "scene": 4,
+      "what": "她在地道里救活了冻僵的燕子"
+    },
+    {
+      "scene": 5,
+      "what": "燕子驮着她飞到花之国，她遇见了花王子"
+    }
+  ],
+  "cover": {
+    "t": 3,
+    "scene": {
+      "place": "flower-kingdom",
+      "camera": [
+        [
+          0,
+          [
+            2350,
+            1250
+          ],
+          0.95
+        ]
+      ],
+      "cast": {
+        "bird": {
+          "actor": "swallow",
+          "at": [
+            1800,
+            1330
+          ],
+          "scale": 0.9
+        },
+        "girl": {
+          "actor": "thumbelina",
+          "at": [
+            0,
+            0
+          ],
+          "scale": 0.36,
+          "rides": "bird",
+          "mood": {
+            "mouth": "grin"
+          }
+        },
+        "prince": {
+          "actor": "flower-prince",
+          "at": [
+            2900,
+            1740
+          ],
+          "scale": 0.56,
+          "mood": {
+            "mouth": "grin"
+          }
+        }
+      },
+      "beats": [
+        {
+          "t": 0,
+          "who": "bird",
+          "do": "go",
+          "to": [
+            2200,
+            1290
+          ],
+          "dur": 6,
+          "how": "fly",
+          "arc": 20
+        },
+        {
+          "t": 0,
+          "who": "girl",
+          "do": "act",
+          "name": "wave",
+          "for": 8
+        },
+        {
+          "t": 0,
+          "who": "prince",
+          "do": "act",
+          "name": "waveBack",
+          "for": 8
+        },
+        {
+          "t": 0,
+          "who": "prince",
+          "do": "look",
+          "at": "bird"
+        }
+      ]
+    }
+  }
+}

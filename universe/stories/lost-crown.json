@@ -1,0 +1,30 @@
+{
+  "id": "lost-crown",
+  "title": "失落的王冠",
+  "author": "原创",
+  "logline": "海王的王冠丢了，小美人鱼游进一座会发光的珊瑚洞，把它找了回来。",
+  "cast": [
+    {
+      "actor": "mermaid-g",
+      "role": "小美人鱼"
+    },
+    {
+      "actor": "sea-king",
+      "role": "海王"
+    }
+  ],
+  "places": [
+    {
+      "set": "seabed-garden",
+      "use": "海底花园"
+    },
+    {
+      "set": "coral-cave",
+      "use": "发光的珊瑚洞"
+    }
+  ],
+  "cover": {
+    "film": "lost-crown",
+    "t": 45
+  }
+}

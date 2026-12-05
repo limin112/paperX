@@ -1,0 +1,10 @@
+node_modules/
+out/
+shots/
+logs/
+public/catalog/
+.DS_Store
+refs/**/*.png
+refs/*.png
+refs/whale-v1/
+.shot-tmp.mjs

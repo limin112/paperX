@@ -1,0 +1,141 @@
+{
+  "id": "tin-soldier",
+  "title": "坚定的锡兵",
+  "author": "安徒生",
+  "year": 1838,
+  "logline": "只有一条腿的锡兵爱上了纸做的舞女。",
+  "cast": [
+    {
+      "actor": "tin-soldier",
+      "role": "独腿锡兵"
+    },
+    {
+      "actor": "paper-dancer",
+      "role": "纸舞女"
+    },
+    {
+      "actor": "goblin",
+      "role": "鼻烟盒里的小妖"
+    },
+    {
+      "actor": "rat",
+      "role": "阴沟里的老鼠"
+    }
+  ],
+  "places": [
+    {
+      "set": "toy-room",
+      "use": "夜里的玩具房"
+    },
+    {
+      "set": "gutter-stream",
+      "use": "雨后的水沟和纸船"
+    },
+    {
+      "set": "fish-belly",
+      "use": "鱼肚子里"
+    },
+    {
+      "set": "fireplace",
+      "use": "火炉"
+    }
+  ],
+  "outline": [
+    {
+      "scene": 1,
+      "what": "二十五个锡兵里只有他一条腿"
+    },
+    {
+      "scene": 2,
+      "what": "他从窗台掉下去，坐纸船漂进阴沟"
+    },
+    {
+      "scene": 3,
+      "what": "一条鱼吞了他，鱼又被买回了同一个家"
+    },
+    {
+      "scene": 4,
+      "what": "他和舞女一起进了火炉"
+    },
+    {
+      "scene": 5,
+      "what": "炉灰里剩下一颗小小的锡心"
+    }
+  ],
+  "cover": {
+    "t": 3,
+    "scene": {
+      "place": "toy-room",
+      "camera": [
+        [
+          0,
+          [
+            2080,
+            1450
+          ],
+          1.0
+        ]
+      ],
+      "cast": {
+        "soldier": {
+          "actor": "tin-soldier",
+          "at": [
+            2300,
+            1810
+          ],
+          "scale": 0.6,
+          "mood": {
+            "mouth": "smile"
+          }
+        },
+        "dancer": {
+          "actor": "paper-dancer",
+          "at": "castleDoor",
+          "scale": 0.56,
+          "mood": {
+            "mouth": "smile"
+          }
+        },
+        "goblin": {
+          "actor": "goblin",
+          "at": "snuffBox",
+          "scale": 0.56
+        }
+      },
+      "beats": [
+        {
+          "t": 0,
+          "who": "soldier",
+          "do": "show",
+          "group": "prop",
+          "value": "rifle"
+        },
+        {
+          "t": 0,
+          "who": "soldier",
+          "do": "look",
+          "at": "dancer"
+        },
+        {
+          "t": 0,
+          "who": "dancer",
+          "do": "look",
+          "at": "soldier"
+        },
+        {
+          "t": 0,
+          "who": "goblin",
+          "do": "show",
+          "group": "prop",
+          "value": "box"
+        },
+        {
+          "t": 0,
+          "who": "goblin",
+          "do": "look",
+          "at": "soldier"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "match-girl",
+  "title": "卖火柴的小女孩",
+  "author": "安徒生",
+  "year": 1845,
+  "logline": "除夕夜的街角，她每划一根火柴，就看见一样温暖的东西；最后一簇光里，奶奶带她飞向星空。",
+  "cast": [
+    { "actor": "match-girl-g", "role": "卖火柴的小女孩" },
+    { "actor": "grandmother-g", "role": "奶奶" }
+  ],
+  "places": [
+    { "set": "snowy-street", "use": "雪夜街角、奶奶出现、飞向星空" },
+    { "set": "vision-stove", "use": "第一根火柴：大火炉" },
+    { "set": "vision-feast", "use": "第二、三根火柴：烤鹅与圣诞树" }
+  ],
+  "outline": [
+    { "scene": 1, "duration": 12, "what": "她抱着单薄披肩走过暖窗，退到墙角，拿出一根火柴" },
+    { "scene": 2, "duration": 11, "what": "第一根火柴照亮大火炉，她伸手取暖" },
+    { "scene": 3, "duration": 11, "what": "第二根照亮烤鹅，第三根照亮圣诞树" },
+    { "scene": 4, "duration": 13, "what": "星星落下，奶奶在暖光中出现，她认出奶奶" },
+    { "scene": 5, "duration": 13, "what": "剩下的火柴一起亮起，奶奶牵着她飞向星空" }
+  ],
+  "cover": { "film": "match-girl", "t": 57.5 }
+}

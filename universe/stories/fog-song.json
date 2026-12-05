@@ -1,0 +1,19 @@
+{
+  "id": "fog-song",
+  "title": "雾里的歌",
+  "author": "原创",
+  "logline": "大雾夜里，王子的船找不到岸。小美人鱼浮上海面唱歌，歌声化成一串光，把船领回了家。",
+  "cast": [
+    { "actor": "mermaid-g", "role": "小美人鱼" },
+    { "actor": "sea-king", "role": "海王" },
+    { "actor": "goldfish-girl-g", "role": "金鱼娘" },
+    { "actor": "whale-girl-g", "role": "鲸鱼娘" },
+    { "actor": "prince-g", "role": "王子" }
+  ],
+  "places": [
+    { "set": "seabed-garden", "use": "海底花园" },
+    { "set": "foggy-sea", "use": "起雾的海面" },
+    { "set": "shore-palace", "use": "天亮的岸边" }
+  ],
+  "cover": { "film": "fog-song", "t": 42.5 }
+}

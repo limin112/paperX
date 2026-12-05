@@ -1,0 +1,77 @@
+{
+  "id": "little-mermaid",
+  "title": "海的女儿",
+  "author": "安徒生",
+  "year": 1837,
+  "logline": "小美人鱼爱上了岸上的王子，用声音向海巫换了一双腿。",
+  "cast": [
+    {
+      "actor": "mermaid",
+      "role": "小美人鱼"
+    },
+    {
+      "actor": "mermaid-girl",
+      "role": "小美人鱼（上岸后，有了双腿）"
+    },
+    {
+      "actor": "prince",
+      "role": "王子"
+    },
+    {
+      "actor": "sea-witch",
+      "role": "海巫"
+    },
+    {
+      "actor": "princess",
+      "role": "邻国公主"
+    }
+  ],
+  "places": [
+    {
+      "set": "seabed-garden",
+      "use": "海底花园，她的家"
+    },
+    {
+      "set": "sea-surface-night",
+      "use": "月夜海面，第一次看见王子的船"
+    },
+    {
+      "set": "storm-sea",
+      "use": "暴风雨，救起王子"
+    },
+    {
+      "set": "witch-cave",
+      "use": "海巫的洞穴，换腿"
+    },
+    {
+      "set": "shore-palace",
+      "use": "沙滩和王宫台阶，上岸"
+    }
+  ],
+  "outline": [
+    {
+      "scene": 1,
+      "what": "十五岁生日，她第一次浮上海面，看见船上的王子"
+    },
+    {
+      "scene": 2,
+      "what": "暴风雨打翻了船，她把王子托到岸边"
+    },
+    {
+      "scene": 3,
+      "what": "她去找海巫，用声音换了一双腿"
+    },
+    {
+      "scene": 4,
+      "what": "她上了岸，王子却认不出是谁救了他"
+    },
+    {
+      "scene": 5,
+      "what": "天亮时她化成泡沫，升上天空"
+    }
+  ],
+  "cover": {
+    "film": "hook",
+    "t": 3.6
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "princess-pea",
+  "title": "豌豆公主",
+  "author": "安徒生",
+  "year": 1835,
+  "logline": "二十层床垫底下的一粒豌豆，验出了一位真正的公主。",
+  "cast": [
+    {
+      "actor": "princess-g",
+      "role": "公主"
+    },
+    {
+      "actor": "prince-g",
+      "role": "王子"
+    },
+    {
+      "actor": "old-queen-g",
+      "role": "老王后"
+    }
+  ],
+  "places": [
+    {
+      "set": "castle-gate-rain",
+      "use": "雨夜的城堡大门"
+    },
+    {
+      "set": "royal-bedroom",
+      "use": "王宫卧室，二十层床垫"
+    }
+  ],
+  "outline": [
+    {
+      "scene": 1,
+      "what": "王子找遍世界也找不到真正的公主"
+    },
+    {
+      "scene": 2,
+      "what": "雨夜有人敲门，一个淋透的姑娘说自己是公主"
+    },
+    {
+      "scene": 3,
+      "what": "老王后在床板上放了一粒豌豆，叠上二十层床垫"
+    },
+    {
+      "scene": 4,
+      "what": "早上公主说一夜没睡好，身上青一块紫一块"
+    },
+    {
+      "scene": 5,
+      "what": "豌豆进了博物馆"
+    }
+  ],
+  "cover": {
+    "film": "princess-pea",
+    "t": 36
+  }
+}

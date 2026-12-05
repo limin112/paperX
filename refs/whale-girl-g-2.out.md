@@ -1,0 +1,1 @@
+图片已保存到当前目录的 [whale-girl-g-parts.png](/Users/limin/vsproject/tmp/huger/popbook/refs/whale-girl-g-parts.png)，尺寸为 1536×1024，共画了 13 个零件。

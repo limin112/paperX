@@ -1,0 +1,69 @@
+{
+  "id": "snow-queen",
+  "title": "冰雪女王",
+  "author": "安徒生",
+  "year": 1844,
+  "logline": "格尔达走遍世界，去冰宫找回被冰雪女王带走的加伊。",
+  "cast": [
+    {
+      "actor": "gerda-g",
+      "role": "格尔达"
+    },
+    {
+      "actor": "kai-g",
+      "role": "加伊"
+    },
+    {
+      "actor": "snow-queen-g",
+      "role": "冰雪女王"
+    },
+    {
+      "actor": "robber-girl-g",
+      "role": "强盗小姑娘"
+    }
+  ],
+  "places": [
+    {
+      "set": "rooftop-roses",
+      "use": "屋顶上的玫瑰花箱"
+    },
+    {
+      "set": "snowy-square",
+      "use": "下雪的广场"
+    },
+    {
+      "set": "robber-camp",
+      "use": "强盗的营地"
+    },
+    {
+      "set": "ice-palace",
+      "use": "冰宫"
+    }
+  ],
+  "outline": [
+    {
+      "scene": 1,
+      "what": "魔镜的碎片掉进了加伊的眼睛"
+    },
+    {
+      "scene": 2,
+      "what": "冰雪女王的雪橇把他带走了"
+    },
+    {
+      "scene": 3,
+      "what": "格尔达一路向北，强盗小姑娘送给她一头驯鹿"
+    },
+    {
+      "scene": 4,
+      "what": "冰宫里加伊在拼冰块"
+    },
+    {
+      "scene": 5,
+      "what": "格尔达的眼泪化开了他心里的冰"
+    }
+  ],
+  "cover": {
+    "film": "snow-queen",
+    "t": 55
+  }
+}

@@ -1,0 +1,52 @@
+{
+ "id": "whale-girl-g",
+ "name": "鲸鱼娘",
+ "body": "refs/whale-girl-g-noarms.png",
+ "faces": {
+  "happy": "refs/whale-girl-g-face-happy.png",
+  "surprised": "refs/whale-girl-g-face-surprised.png",
+  "sad": "refs/whale-girl-g-face-sad.png",
+  "shy": "refs/whale-girl-g-face-shy.png",
+  "closed": "refs/whale-girl-g-face-closed.png"
+ },
+ "arms": "refs/whale-girl-g-arms.png",
+ "shoulders": [
+  [
+   338,
+   792
+  ],
+  [
+   686,
+   792
+  ]
+ ],
+ "arm_length": 280,
+ "face": [
+  512,
+  560,
+  220,
+  140
+ ],
+ "palette": [
+  [
+   "深海蓝",
+   "#2a4fb0"
+  ],
+  [
+   "天蓝",
+   "#6cc6f2"
+  ],
+  [
+   "肤色",
+   "#f6dcc4"
+  ],
+  [
+   "奶白",
+   "#fbf3e4"
+  ],
+  [
+   "深蓝",
+   "#1c2f73"
+  ]
+ ]
+}

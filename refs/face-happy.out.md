@@ -1,0 +1,1 @@
+图片已保存到当前目录下的 [whale-girl-g-face-happy.png](/Users/limin/vsproject/tmp/huger/popbook/refs/whale-girl-g-face-happy.png)，尺寸为 1024×1536 像素。

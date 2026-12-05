@@ -1,0 +1,1 @@
+图片已保存至当前目录的 [whale-girl-g-arms.png](/Users/limin/vsproject/tmp/huger/popbook/refs/whale-girl-g-arms.png)，尺寸为 1536×1024 像素。

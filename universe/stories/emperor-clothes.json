@@ -1,0 +1,65 @@
+{
+  "id": "emperor-clothes",
+  "title": "皇帝的新装",
+  "author": "安徒生",
+  "year": 1837,
+  "logline": "两个骗子织了一件只有聪明人才看得见的衣服。",
+  "cast": [
+    {
+      "actor": "emperor-g",
+      "role": "皇帝"
+    },
+    {
+      "actor": "emperor-undies-g",
+      "role": "皇帝（只穿内衣）"
+    },
+    {
+      "actor": "swindler-g",
+      "role": "骗子（两个，同一角色）"
+    },
+    {
+      "actor": "little-boy-g",
+      "role": "说真话的小孩"
+    }
+  ],
+  "places": [
+    {
+      "set": "throne-hall",
+      "use": "王宫大厅"
+    },
+    {
+      "set": "weaving-room",
+      "use": "织布间，空的织机"
+    },
+    {
+      "set": "parade-street",
+      "use": "游行的大街"
+    }
+  ],
+  "outline": [
+    {
+      "scene": 1,
+      "what": "皇帝炫耀新袍，两个骗子用空织机勾走他的钱"
+    },
+    {
+      "scene": 2,
+      "what": "骗子吹嘘神奇布料，皇帝摸不着却不肯承认"
+    },
+    {
+      "scene": 3,
+      "what": "原地换装：紫红长袍消失，条纹内衣出现"
+    },
+    {
+      "scene": 4,
+      "what": "皇帝穿着内衣游行，摆出最体面的姿势"
+    },
+    {
+      "scene": 5,
+      "what": "小孩响亮说出真相，全场安静，皇帝继续走"
+    }
+  ],
+  "cover": {
+    "film": "emperor-clothes",
+    "t": 52
+  }
+}

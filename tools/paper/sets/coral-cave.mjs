@@ -1,0 +1,60 @@
+// 发光的珊瑚洞：与海底花园同一片海。洞壁由远及近，发光珊瑚与水晶分布在中央沙地两侧。
+// 王冠是独立物件 crown，默认藏在水晶后；可 move / show / hide。
+export const set = {
+  name: '发光的珊瑚洞',
+  size: [3600, 2000],
+  sky: [[0, '#17162f'], [600, '#211d42'], [1200, '#292448'], [2000, '#101426']],
+  marks: {
+    mouth: [1730, 1770],
+    centre: [1750, 1800],
+    crystal: [2350, 1790],
+    crown: [2430, 1690],
+    glowTrail: [1150, 1790],
+    swimHigh: [1750, 1250],
+    enterLeft: [-260, 1500],
+    enterRight: [3860, 1500],
+  },
+  layers: [
+    { depth: 0.52, items: [
+      { el: 'el-light-rays', x: 520, y: 1000, w: 1100, alpha: 0.06, anchor: [0.5, 1] },
+      { el: 'el-cave-arch', x: 1780, y: 1630, w: 2800, alpha: 0.34 },
+      { el: 'el-cave-arch', x: 2200, y: 1370, w: 2100, alpha: 0.18, flip: true },
+    ] },
+    { depth: 0.7, items: [
+      { el: 'el-fish-stripe', x: 1100, y: 940, w: 150, alpha: 0.55, drift: { speed: 26, from: -300, to: 3900 } },
+      { el: 'el-fish-long', x: 2700, y: 1130, w: 180, alpha: 0.5, drift: { speed: -24, from: -300, to: 3900 } },
+      { el: 'el-glow-coral', x: 490, y: 1580, w: 430, alpha: 0.55, pulse: { amp: 0.08, speed: 0.7 }, sway: { amp: 1, speed: 0.6 } },
+      { el: 'el-fan-coral', x: 3090, y: 1560, w: 510, alpha: 0.65, pulse: { amp: 0.06, speed: 0.8 } },
+      { el: 'el-glow-rocks', x: 800, y: 1690, w: 360, alpha: 0.7, pulse: { amp: 0.08, speed: 0.8 } },
+      { el: 'el-glow-rocks', x: 2820, y: 1690, w: 400, alpha: 0.7, pulse: { amp: 0.08, speed: 0.65, phase: 2 } },
+    ] },
+    { depth: 0.9, items: [
+      { el: 'el-sand-patch', x: 1750, y: 2100, w: 3000, alpha: 0.38 },
+      { glow: { r: 420, color: '#72efda' }, x: 2350, y: 1550, alpha: 0.34, pulse: { amp: 0.3, speed: 0.9 } },
+      { glow: { r: 280, color: '#7ce9ff' }, x: 730, y: 1580, alpha: 0.3, pulse: { amp: 0.28, speed: 0.75, phase: 1 } },
+      { glow: { r: 300, color: '#b99cff' }, x: 3120, y: 1560, alpha: 0.28, pulse: { amp: 0.3, speed: 0.85, phase: 2 } },
+      { glow: { r: 380, color: '#4fe3ce' }, x: 1020, y: 1520, alpha: 0.3, pulse: { amp: 0.28, speed: 0.8 } },
+      { glow: { r: 420, color: '#ee83df' }, x: 2920, y: 1520, alpha: 0.26, pulse: { amp: 0.28, speed: 0.7, phase: 1 } },
+      { glow: { r: 220, color: '#72efda' }, x: 1560, y: 1680, alpha: 0.24, pulse: { amp: 0.3, speed: 1.1, phase: 2 } },
+      { el: 'el-crystal-cluster', id: 'crownCrystal', x: 2350, y: 1840, w: 570, pulse: { amp: 0.05, speed: 1 } },
+      { el: 'el-crystal-cluster', x: 730, y: 1860, w: 310, alpha: 0.75, pulse: { amp: 0.08, speed: 0.8, phase: 1 } },
+      { el: 'el-crystal-cluster', x: 3120, y: 1840, w: 330, alpha: 0.72, pulse: { amp: 0.07, speed: 0.9, phase: 2 } },
+      { el: 'el-glow-coral', x: 1020, y: 1880, w: 600, pulse: { amp: 0.07, speed: 0.85 }, sway: { amp: 1.3, speed: 0.7 } },
+      { el: 'el-fan-coral', x: 2920, y: 1900, w: 620, pulse: { amp: 0.06, speed: 0.75, phase: 1 } },
+      { el: 'el-glow-coral', x: 1560, y: 1910, w: 310, alpha: 0.8, pulse: { amp: 0.08, speed: 1.1, phase: 2 } },
+    ] },
+    { depth: 1.02, items: [
+      { el: 'el-crown', id: 'crown', x: 2430, y: 1690, w: 260, pulse: { amp: 0.08, speed: 1.2 } },
+    ] },
+    { actors: true, depth: 1 },
+    { depth: 1.14, items: [
+      { el: 'el-cave-arch', x: 1800, y: 1060, w: 3600, alpha: 0.94 },
+      { el: 'el-cave-arch', x: -350, y: 2050, w: 2200, alpha: 0.94 },
+      { el: 'el-cave-arch', x: 4150, y: 2050, w: 2200, flip: true, alpha: 0.94 },
+      { el: 'el-kelp-near', x: 140, y: 2100, w: 700, sway: { amp: 1.8, speed: 0.55 } },
+      { el: 'el-kelp-near', x: 3470, y: 2100, w: 760, flip: true, sway: { amp: 1.8, speed: 0.5, phase: 1.5 } },
+      { el: 'el-bubbles', x: 620, y: 1660, w: 110, alpha: 0.75, bob: { amp: 35, speed: 0.5 } },
+      { el: 'el-bubbles', x: 3050, y: 1540, w: 90, alpha: 0.7, bob: { amp: 30, speed: 0.45, phase: 2 } },
+    ] },
+  ],
+};

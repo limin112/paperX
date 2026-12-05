@@ -1,0 +1,20 @@
+{
+  "name": "paper-theatre",
+  "type": "module",
+  "scripts": {
+    "start": "vite --config vite.film.config.mjs & vite",
+    "dev": "vite",
+    "film-server": "vite --config vite.film.config.mjs",
+    "catalog": "node tools/catalog.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.2",
+    "vite": "^8.4.1"
+  },
+  "description": "A troupe of code-drawn paper puppets that perform fairy tales from a script and render them to video.",
+  "repository": "https://github.com/limin112/paperX",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}

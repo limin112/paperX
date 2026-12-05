@@ -1,0 +1,81 @@
+{
+  "id": "ugly-duckling",
+  "title": "丑小鸭",
+  "author": "安徒生",
+  "year": 1843,
+  "logline": "一只被所有人嫌弃的灰色小鸭，熬过一个冬天，发现自己是天鹅。",
+  "cast": [
+    {
+      "actor": "duckling",
+      "role": "丑小鸭"
+    },
+    {
+      "actor": "mother-duck",
+      "role": "鸭妈妈"
+    },
+    {
+      "actor": "yellow-duckling",
+      "role": "黄毛小鸭（三只，同一造型）"
+    },
+    {
+      "actor": "hen",
+      "role": "母鸡"
+    },
+    {
+      "actor": "cat",
+      "role": "猫"
+    },
+    {
+      "actor": "swan",
+      "role": "天鹅（长大后的他，也演天鹅群）"
+    }
+  ],
+  "places": [
+    {
+      "set": "farmyard",
+      "use": "养鸭场"
+    },
+    {
+      "set": "reed-marsh",
+      "use": "芦苇沼泽"
+    },
+    {
+      "set": "old-hut",
+      "use": "老婆婆的小屋"
+    },
+    {
+      "set": "winter-lake",
+      "use": "结冰的湖"
+    },
+    {
+      "set": "spring-garden",
+      "use": "春天的花园池塘"
+    }
+  ],
+  "outline": [
+    {
+      "scene": 1,
+      "what": "最大的那只蛋最后才破壳，出来一只灰色的大个子"
+    },
+    {
+      "scene": 2,
+      "what": "养鸭场里谁都啄他，他逃走了"
+    },
+    {
+      "scene": 3,
+      "what": "猫和母鸡嫌他不会生蛋也不会打呼噜"
+    },
+    {
+      "scene": 4,
+      "what": "冬天他差点冻在冰里"
+    },
+    {
+      "scene": 5,
+      "what": "春天他低头看水面，水里是一只天鹅"
+    }
+  ],
+  "cover": {
+    "film": "ugly-duckling",
+    "t": 73.2
+  }
+}

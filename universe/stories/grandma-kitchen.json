@@ -1,0 +1,26 @@
+{
+  "id": "grandma-kitchen",
+  "title": "会走的年夜饭",
+  "author": "原创",
+  "logline": "除夕夜，奶奶在暖和的小厨房里教卖火柴的小女孩烤鹅，烤好的鹅却从盘子里站起来，自己走了。",
+  "cast": [
+    {
+      "actor": "grandmother-g",
+      "role": "奶奶"
+    },
+    {
+      "actor": "match-girl-g",
+      "role": "卖火柴的小女孩"
+    }
+  ],
+  "places": [
+    {
+      "set": "grandma-kitchen",
+      "use": "奶奶的小厨房"
+    }
+  ],
+  "cover": {
+    "film": "grandma-kitchen",
+    "t": 26
+  }
+}

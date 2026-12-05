@@ -1,0 +1,30 @@
+{
+  "id": "wedding-night",
+  "title": "豌豆贵宾",
+  "author": "原创",
+  "logline": "豌豆公主和王子成婚的那天夜里，老王后在王宫露台上放烟花，那颗豌豆也被请来当了贵宾。",
+  "cast": [
+    {
+      "actor": "princess-g",
+      "role": "公主"
+    },
+    {
+      "actor": "prince-g",
+      "role": "王子"
+    },
+    {
+      "actor": "old-queen-g",
+      "role": "老王后"
+    }
+  ],
+  "places": [
+    {
+      "set": "palace-terrace-night",
+      "use": "王宫露台的夜晚"
+    }
+  ],
+  "cover": {
+    "film": "wedding-night",
+    "t": 58
+  }
+}

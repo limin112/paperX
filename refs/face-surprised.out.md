@@ -1,0 +1,1 @@
+图片已保存至当前目录下的 [whale-girl-g-face-surprised.png](/Users/limin/vsproject/tmp/huger/popbook/refs/whale-girl-g-face-surprised.png)，尺寸为 1024×1536 像素。

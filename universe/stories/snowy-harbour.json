@@ -1,0 +1,26 @@
+{
+  "id": "snowy-harbour",
+  "title": "雪夜的港口",
+  "author": "原创",
+  "logline": "下雪的除夕夜，小美人鱼浮出海面，在港口的石阶边遇见了卖火柴的小女孩，用一颗会发光的珍珠换了她一根火柴。",
+  "cast": [
+    {
+      "actor": "mermaid-g",
+      "role": "小美人鱼"
+    },
+    {
+      "actor": "match-girl-g",
+      "role": "卖火柴的小女孩"
+    }
+  ],
+  "places": [
+    {
+      "set": "snowy-harbour",
+      "use": "雪夜的港口"
+    }
+  ],
+  "cover": {
+    "film": "snowy-harbour",
+    "t": 44
+  }
+}
