@@ -216,6 +216,21 @@ $('how').onclick = howTo;
 const installLine = `git clone ${cat.repo || '<仓库地址>'}`;
 $('installCmd').textContent = installLine;
 $('installCopy').onclick = () => copy(installLine);
+// The website's host does not answer range requests for the films, so the browser cannot jump around in them.
+// On the website each film that opens is also fetched whole in the background; once it is in, the player switches
+// to that copy at the same second and the bar can be dragged anywhere. (The local preview server can seek already.)
+function seekable(v) {
+  if (LIVE || v.dataset.whole) return;
+  v.dataset.whole = 'loading';
+  fetch(v.currentSrc || v.src).then((r) => (r.ok ? r.blob() : Promise.reject(r.status))).then((blob) => {
+    if (!v.isConnected) return;
+    const at = v.currentTime, playing = !v.paused && !v.ended, url = URL.createObjectURL(blob);
+    v.addEventListener('loadedmetadata', () => { v.currentTime = at; if (playing) v.play().catch(() => {}); }, { once: true });
+    v.src = url; v.dataset.whole = url;
+  }).catch(() => { delete v.dataset.whole; });
+}
+new MutationObserver(() => document.querySelectorAll('#dlg video').forEach(seekable)).observe($('dlg'), { childList: true, subtree: true });
+$('dlg').addEventListener('close', () => document.querySelectorAll('#dlg video').forEach((v) => { v.pause(); if (v.dataset.whole?.startsWith('blob:')) URL.revokeObjectURL(v.dataset.whole); }));
 $('dlgx').onclick = () => $('dlg').close();
 $('dlg').addEventListener('click', (e) => { if (e.target === $('dlg')) $('dlg').close(); });
 $('dlg').addEventListener('close', () => { $('dlgbody').innerHTML = ''; });   // stops a film that is playing
