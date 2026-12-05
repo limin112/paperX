@@ -4,7 +4,10 @@ export const film = {
   id: 'little-mermaid',
   title: '海的女儿',
   // 旁白用系统自带的声音；角色台词可以单独指定
-  voices: { narrator: { voice: 'Tingting', rate: 160 }, witch: { voice: 'Grandma (中文（中国大陆）)', rate: 150 } },
+  voices: {
+    narrator: { zen: 'Achernar' },
+    witch: { zen: 'Gacrux', style: 'An old sea witch: a low, slightly raspy voice, slow and sly, never shouting.' },
+  },
   scenes: [
     {
       place: 'seabed-garden', duration: 17,
@@ -13,12 +16,12 @@ export const film = {
       cast: { mer: { actor: 'mermaid', at: 'enterLeft' } },
       beats: [
         { t: 2.5, who: 'mer', do: 'go', to: [1250, 1560], dur: 5 },
-        { t: 4.4, caption: '在海的最深处，住着海王的六个女儿。', for: 3.4 },
+        { t: 3.6, caption: '在海的最深处，住着海王的六个女儿。', for: 5.0 },
         { t: 8, who: 'mer', do: 'look', at: [0.3, 0.9], for: 2.2 },
-        { t: 8.2, caption: '最小的那个，最爱听海面上的故事。', for: 3.4 },
+        { t: 8.8, caption: '最小的那个，最爱听海面上的故事。', for: 3.4 },
         { t: 10.6, who: 'mer', do: 'look', at: [0.1, -1] },
         { t: 10.8, who: 'mer', do: 'mood', mouth: 'o', brows: 9, for: 1.6 },
-        { t: 12, caption: '十五岁生日这天，她终于可以浮上去看一看了。', for: 3.8 },
+        { t: 12.3, caption: '十五岁生日这天，她终于可以浮上去看一看了。', for: 3.8 },
         { t: 12.6, who: 'mer', do: 'go', to: [1700, 760], dur: 4.2 },
         { t: 12.8, do: 'bubbles', at: 'mer', for: 2.4 },
       ],
@@ -147,7 +150,7 @@ export const film = {
         { t: 8.8, who: 'girl', do: 'act', name: 'sad', for: 2.8 },
         { t: 11.4, who: 'girl', do: 'show', group: 'tears', value: null },
         { t: 11.6, who: 'girl', do: 'mood', mouth: 'smile', brows: 2 },
-        { t: 11.8, caption: '她最后看了王子一眼，轻轻笑了一下。', for: 3.6 },
+        { t: 11.4, caption: '她最后看了王子一眼，轻轻笑了一下。', for: 3.9 },
         { t: 12.2, who: 'girl', do: 'act', name: 'wave', for: 2 },
         { t: 14.2, who: 'girl', do: 'go', to: [1380, 620], dur: 5.4 },
         { t: 14.2, who: 'girl', do: 'look', at: [0, -1] },

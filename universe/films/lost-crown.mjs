@@ -4,9 +4,9 @@ export const film = {
   id: 'lost-crown',
   title: '失落的王冠',
   voices: {
-    narrator: { voice: 'Tingting', rate: 155 },
-    king: { voice: 'Tingting', rate: 145 },
-    mer: { voice: 'Tingting', rate: 170 },
+    narrator: { zen: 'Achernar' },
+    king: { zen: 'Algenib', style: 'An old, kind sea king: a deep, warm voice, smiling and proud of his daughter.' },
+    mer: { zen: 'Aoede' },
   },
   scenes: [
     {
@@ -22,7 +22,7 @@ export const film = {
         { t: 1, who: 'king', do: 'show', group: 'headpiece', value: null },
         { t: 1.1, who: 'king', do: 'act', name: 'surprise', for: 1.7 },
         { t: 0.4, caption: '海王的王冠，丢在了花园里。', for: 3.6 },
-        { t: 3.2, who: 'king', say: '哎呀，王冠不见了！', for: 2.8 },
+        { t: 3.6, who: 'king', say: '哎呀，王冠不见了！', for: 2.6 },
         { t: 4, who: 'mer', do: 'go', to: [1460, 1630], dur: 3.4 },
         { t: 6.6, who: 'mer', do: 'act', name: 'surprise', for: 1.8 },
         { t: 7.4, who: 'mer', say: '别急，我来找！', for: 2.6 },

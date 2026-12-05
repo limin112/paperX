@@ -59,7 +59,7 @@ description: 纸上剧场：用代码画的可复用童话角色、地点和元�
    - 人站的地方要合理：在水里的人前面有一层浪挡住下半身；道具不要摆在人身后把人挡住，也不要被人挡住。
    - 地点里的高墙、栏杆只占画面下半部分；有天空的效果（烟花、月亮、流星）时镜头要拉到看得见天空。
    然后看静帧：`node tools/stills.mjs story:<id> paper <名字> <秒> <秒> ...`，每场看两帧（`shots/<名字>-<秒>.jpg`），不对就改。
-6. **配旁白。** `node tools/voice.mjs <id>` 用系统自带的中文语音生成 `out/<id>-voice.wav`，并记下每句的真实时长。它报 overlap 时，把后面那句的时间往后挪。
+6. **配旁白。** 有 `ZENMUX_API_KEY` 时用 GenAI 配音：在剧本的 `voices` 里给旁白和每个说话的角色配一个 ZenMux 声音（例如 `narrator: { zen: 'Achernar' }`、`mer: { zen: 'Aoede' }`，可加一句英文 `style` 说明嗓音），然后 `node tools/zenvoice.mjs <id> --check`。它生成 `out/<id>-voice.wav`、记下每句的真实时长，并让听音模型核对有没有念错字（他/她、同音字的差别不算错）。同一个角色在不同片子里用同一个声音。没有 Key 时才用 `node tools/voice.mjs <id>`（系统自带语音，偏电子音）。两种都会报 overlap：把后面那句的时间往后挪，或把这句提前。
 7. **出片。** `node tools/film.mjs story:<id> <画风>` 生成 `out/<id>-<画风>.mp4`，有旁白文件时会自动合进去。竖屏加 `--ratio 9:16`，输出 `out/<id>-<画风>-tall.mp4`。
 8. **交付时说清楚：** 片子路径和时长；哪些素材是这次新做的；自己看过哪些帧；还有什么地方不满意。没有亲耳听过旁白要直说。
 

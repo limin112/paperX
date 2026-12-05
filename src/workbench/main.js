@@ -42,9 +42,14 @@ const drawn = new Set(['paper', ...(cat.styled ?? [])]);   // styles the whole l
 const look = (src) => (state.style !== 'paper' && /^catalog\/(char|set|el|story)\//.test(src) ? src.replace('catalog/', `catalog/${state.style}/`) : src);
 const raw = (src) => `<img loading="lazy" decoding="async" src="${B}${src}${v}" alt="">`;
 const img = (src) => raw(look(src));
+// on the website the cards in the grids load a small copy of the picture (made by tools/export-site.mjs); details load the full one
+const small = (src) => (LIVE || !src || !/^catalog\/(?:[a-z]+\/)?(char|set|story|film)\/[^/]+$/.test(src) || /-(head|sheet)\.[a-z]+$/.test(src) ? src : src.replace(/\.(jpg|png|webp)$/, '.sm.webp'));
+const thumb = (src) => raw(small(look(src)));
+// films still spoken by the Mac's built-in voices say so next to their title
+const voiced = (f) => (f.voice === 'mac' ? '（Mac 电子音）' : '');
 
-const TABS = [['stories', '故事', cat.stories.length], ['characters', '角色', ready(cat.characters).length], ['places', '地点', ready(cat.places).length], ['elements', '元素', cat.elements.length], ['styles', '画风', cat.styles.length], ['films', '成片', cat.films.length]];
-const state = { tab: TABS.some(([id]) => id === location.hash.slice(1)) ? location.hash.slice(1) : 'stories', story: null, group: null, q: '', style: drawn.has(localStorage.getItem('style')) ? localStorage.getItem('style') : 'paper' };
+const TABS = [['characters', '角色', ready(cat.characters).length], ['places', '地点', ready(cat.places).length], ['elements', '元素', cat.elements.length], ['styles', '画风', cat.styles.length], ['stories', '故事', cat.stories.length], ['films', '成片', cat.films.length]];
+const state = { tab: TABS.some(([id]) => id === location.hash.slice(1)) ? location.hash.slice(1) : 'characters', story: null, group: null, q: '', style: drawn.has(localStorage.getItem('style')) ? localStorage.getItem('style') : 'paper' };
 $('stat').textContent = `${cat.stories.length} 个故事 · ${ready(cat.characters).length} 个角色 · ${ready(cat.places).length} 个地点 · ${cat.elements.length} 个元素 · ${cat.styles.length} 种画风`;
 $('built').textContent = `目录更新于 ${new Date(cat.built).toLocaleString('zh-CN', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' })}`;
 
@@ -57,14 +62,14 @@ function card(kind, x) {
   const extra = kind === 'elements' ? ` data-group="${x.group}"` : ` data-stories="${(x.stories ?? []).join(' ')}"`;
   const title = kind === 'elements' ? '' : `<div class="name">${esc(x.name)}</div>`;
   return `<div class="card" ${attrs(kind, x, extra)}>
-    <div class="pic${kind === 'places' ? ' land' : kind === 'characters' ? ' char' : ''}"${kind === 'styles' ? ` style="background:${x.ground}"` : ''}>${kind === 'characters' && state.style === 'paper' && (x.art || x.portrait) ? raw(x.portrait ?? x.art) : img(x.thumb)}</div>
+    <div class="pic${kind === 'places' ? ' land' : kind === 'characters' ? ' char' : ''}"${kind === 'styles' ? ` style="background:${x.ground}"` : ''}>${kind === 'characters' && state.style === 'paper' && (x.art || x.portrait) ? raw(small(x.portrait ?? x.art)) : thumb(x.thumb)}</div>
     ${title}<div class="id">${x.id}</div>
     ${tags.length ? `<div class="tags">${tags.filter(Boolean).map((t) => `<span class="tag">${esc(t)}</span>`).join('')}</div>` : ''}</div>`;
 }
 function storyCard(s) {
   const cast = s.cast.map((c) => byId.characters.get(c.actor)).filter((x) => x?.head);
   return `<div class="card story" ${attrs('stories', s)}>
-    <div class="cover">${s.thumb ? img(s.thumb) : ''}${s.film ? '<span class="badge">已有成片</span>' : ''}</div>
+    <div class="cover">${s.thumb ? thumb(s.thumb) : ''}${s.film ? '<span class="badge">已有成片</span>' : ''}</div>
     <div class="body"><div class="ttl"><h3>${esc(s.title)}</h3><span>${esc(s.author)}${s.year ? ` · ${s.year}` : ''}</span></div><div class="log">${esc(s.logline)}</div>
       <div class="faces">${cast.map((x) => img(x.head)).join('')}<span>${s.cast.length} 个角色 · ${s.places.length} 个地点</span></div></div></div>`;
 }
@@ -79,8 +84,8 @@ function styleCard(x) {
 function filmCard(f) {
   const sub = [f.style, f.tall ? '竖屏' : null, `${(f.bytes / 1e6).toFixed(1)} MB`].filter(Boolean).join(' · ');
   return `<div class="card story film" ${attrs('films', { ...f, id: f.name })}>
-    <div class="cover">${raw(f.poster)}<span class="play"></span>${f.seconds ? `<span class="len">${clock(f.seconds)}</span>` : ''}</div>
-    <div class="body"><div class="name" style="margin:0">${esc(f.title)}</div><div class="id">${esc(sub)}</div></div></div>`;
+    <div class="cover">${raw(small(f.poster))}<span class="play"></span>${f.seconds ? `<span class="len">${clock(f.seconds)}</span>` : ''}</div>
+    <div class="body"><div class="name" style="margin:0">${esc(f.title + voiced(f))}</div><div class="id">${esc(sub)}</div></div></div>`;
 }
 const BUILD = {
   stories: () => `<div class="grid big">${cat.stories.map(storyCard).join('')}</div>`,
@@ -142,7 +147,7 @@ function detail(kind, id) {
   if (kind === 'stories') return storyDetail(stories.get(id));
   if (kind === 'films') {
     const f = films.get(id);
-    return open(`<div class="in"><h2>${esc(f.title)}</h2><p class="id">${esc([f.style, clock(f.seconds), f.file].filter(Boolean).join(' · '))}</p><video controls autoplay poster="${B}${f.poster}${v}" src="${B}${f.file}" style="${f.tall ? 'max-height:70vh;width:auto;margin:auto' : ''}"></video></div>`);
+    return open(`<div class="in"><h2>${esc(f.title + voiced(f))}</h2><p class="id">${esc([f.style, clock(f.seconds), f.file].filter(Boolean).join(' · '))}</p><video controls autoplay poster="${B}${f.poster}${v}" src="${B}${f.file}" style="${f.tall ? 'max-height:70vh;width:auto;margin:auto' : ''}"></video></div>`);
   }
   const x = byId[kind].get(id);
   const name = kind === 'elements' ? x.id : `${x.name} (${x.id})`;

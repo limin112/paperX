@@ -99,8 +99,10 @@ async function hear(file, question = ASK) {
     { type: 'text', text: question }, { type: 'input_audio', input_audio: { data: wav.toString('base64'), format: 'wav' } }] }] });
   return r.ok ? (await r.json()).choices[0].message.content.trim() : `(listen failed ${r.status})`;
 }
+// Gemini's takes clip now and then: repair the clipped peaks, take the hiss off the top, leave headroom, and soften
+// both ends of every line so nothing clicks where it starts or stops
 const trim = (raw, out) => execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', raw, '-af',
-  'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.12,areverse',
+  'adeclip,lowpass=f=9000,volume=0.5,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.12,areverse,afade=t=in:d=0.02,areverse,afade=t=in:d=0.06,areverse',
   '-ar', '48000', '-ac', '2', out]);
 
 // quiet stretches of a file, neighbours that touch merged into one: [{ a, b }] in seconds

@@ -3,7 +3,11 @@
 export const film = {
   id: 'ugly-duckling',
   title: '丑小鸭',
-  voices: { narrator: { voice: 'Tingting', rate: 160 }, duck: { voice: 'Sandy (中文（中国大陆）)', rate: 170 }, swanSelf: { voice: 'Sandy (中文（中国大陆）)', rate: 170 } },
+  voices: {
+    narrator: { zen: 'Achernar' },
+    duck: { zen: 'Leda', style: 'A shy young duckling: a soft, young voice, a little unsure.' },
+    swanSelf: { zen: 'Leda', style: 'The same young voice, now amazed and quietly happy.' },
+  },
   scenes: [
     {
       place: 'farmyard', duration: 20,

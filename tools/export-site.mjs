@@ -40,6 +40,11 @@ await pool(jobs, os.cpus().length, async (f) => {
   mkdirSync(dirname(to), { recursive: true });
   if (f.endsWith('.jpg')) copyFileSync(f, to);
   else await run(FF, ['-v', 'error', '-y', '-i', f, '-c:v', 'libwebp', '-quality', '82', '-compression_level', '5', to]);
+  // a small copy for the cards in the grids (twice the size they are shown at); the full picture is kept for the detail views
+  const card = f.replace(/\\/g, '/').match(/catalog\/(?:[a-z]+\/)?(char|set|story|film)\/[^/]+$/);
+  if (card && !/-(head|sheet)\.[a-z]+$/.test(f)) {
+    await run(FF, ['-v', 'error', '-y', '-i', f, '-vf', `scale='min(${card[1] === 'char' ? 360 : 640},iw)':-2`, '-c:v', 'libwebp', '-quality', '78', to.replace(/\.(jpg|webp)$/, '.sm.webp')]);
+  }
   if (++done % 500 === 0) console.log(`pictures ${done}/${jobs.length}`);
 });
 // 3. the films, 720p (the catalogue then gives their size on the website)

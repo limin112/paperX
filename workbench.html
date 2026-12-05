@@ -77,6 +77,8 @@ h1,h2,h3{font-family:"Songti SC","STSong",serif;margin:0}
 .btn.go{background:var(--accent);border-color:var(--accent);font-weight:600;border-radius:999px;padding:8px 20px}
 .btn:disabled{opacity:.45;cursor:not-allowed}
 .empty{color:#a8977e;padding:30px 0}
+.salute{margin:12px 0 0;padding:9px 16px;border-radius:12px;background:#fbf3e2;border:1px solid var(--line);color:#5b4632;font-size:14px;display:flex;gap:12px;align-items:center}
+.salute b{color:var(--accent);font-family:"Songti SC","STSong",serif;font-size:17px;white-space:nowrap}
 .foot{margin-top:46px;padding-top:16px;border-top:1px solid var(--line);color:var(--soft);font-size:13px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .foot button{border:0;background:none;color:var(--teal);cursor:pointer;padding:0;text-decoration:underline}
 .toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);background:var(--ink);color:#fff8ea;padding:9px 18px;border-radius:999px;font-size:14px;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.3);max-width:90vw}
@@ -135,10 +137,11 @@ dialog video{width:100%;border-radius:12px;background:#000;display:block}
     <input id="q" placeholder="搜索名字或 id" aria-label="搜索">
     <div class="install" title="把仓库下载下来，Skill 就装好了"><span class="lab">安装 Skill</span><code id="installCmd"></code><button class="btn go" id="installCopy">复制</button><button class="help" id="how" aria-label="安装说明">?</button></div>
   </div>
+  <div class="salute"><b>致敬 Step 5</b><span>这座剪纸童话库里的新角色、新地点和短片，都是 Step 5 照着 Skill 一步步做出来的。</span></div>
   <div class="bar"><div class="looksbar" id="looks"></div><div class="tabs" id="tabs"></div></div>
   <div class="chips" id="filters"></div>
   <div id="view"></div>
-  <div class="foot"><span>角色由图像模型画一次，之后所有画面都由代码演出，没有用视频模型。</span><span id="built"></span><button id="rebuild">刷新目录</button></div>
+  <div class="foot"><span>用 Step 5 制作 · 致敬 Step 5。</span><span>角色由图像模型画一次，之后所有画面都由代码演出，没有用视频模型。</span><span id="built"></span><button id="rebuild">刷新目录</button></div>
 </div>
 <dialog id="dlg"><button class="x" id="dlgx" aria-label="关闭">×</button><div id="dlgbody"></div></dialog>
 <script type="module" src="/src/workbench/main.js"></script>

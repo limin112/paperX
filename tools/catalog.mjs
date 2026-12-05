@@ -100,11 +100,19 @@ for (const f of list('out', '.mp4')) {
   const id = style ? base.slice(0, -style.id.length - 1) : base;
   let title = NAMED[name] ?? NAMED[id] ?? null;
   if (!title && existsSync(`universe/films/${id}.mjs`)) { try { title = (await import(`../universe/films/${id}.mjs`)).film.title; } catch { /* keep the file name */ } }
+  // whose voice it speaks with: GenAI TTS (the script's voices name ZenMux voices) or the Mac's own; none when nobody speaks
+  let voice = null;
+  if (existsSync(`universe/films/${id}.mjs`)) {
+    try {
+      const fm = (await import(`../universe/films/${id}.mjs`)).film;
+      if (fm.scenes?.some((sc) => (sc.beats ?? []).some((bt) => bt.say || bt.caption))) voice = Object.values(fm.voices ?? {}).some((v) => v?.zen) ? 'genai' : 'mac';
+    } catch { /* unknown */ }
+  }
   // length, read from what ffmpeg prints about the file
   const m = (spawnSync('ffmpeg', ['-hide_banner', '-i', `out/${f}`], { encoding: 'utf8' }).stderr ?? '').match(/Duration: (\d+):(\d+):([\d.]+)/);
   const seconds = m ? Number(m[1]) * 3600 + Number(m[2]) * 60 + Number(m[3]) : null;
   const story = stories.find((s) => s.id === id);
-  films.push({ file: `out/${f}`, name, id, title: title ?? name, style: style?.name ?? null, tall, seconds, story: story?.id ?? null, bytes: statSync(`out/${f}`).size, poster: story?.thumb && !tall ? story.thumb : `catalog/film/${name}.jpg` });
+  films.push({ file: `out/${f}`, name, id, title: title ?? name, style: style?.name ?? null, voice, tall, seconds, story: story?.id ?? null, bytes: statSync(`out/${f}`).size, poster: story?.thumb && !tall ? story.thumb : `catalog/film/${name}.jpg` });
 }
 films.sort((a, b) => (a.story ? 0 : 1) - (b.story ? 0 : 1) || (b.seconds ?? 0) - (a.seconds ?? 0));
 for (const fm of films) if (fm.seconds && fm.poster.startsWith('catalog/film/') && stale(`public/${fm.poster}`, fm.file)) {
